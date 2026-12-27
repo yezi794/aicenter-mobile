@@ -1,0 +1,36 @@
+{
+  "name": "aicenter-mobile",
+  "private": true,
+  "version": "3.5.2",
+  "description": "AI 聚合中心手机端（Jet Hub 渠道 + OFM + 本机网关，单机版）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "build:only": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "preview": "vite preview",
+    "cap:sync": "cap sync",
+    "smoke": "npm run build:only && node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/browser": "^7.0.1",
+    "@capacitor/clipboard": "^7.0.4",
+    "@capacitor/core": "^7.4.0",
+    "@capacitor/filesystem": "^7.1.0",
+    "@capacitor/preferences": "^7.0.1",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.0",
+    "@types/qrcode": "^1.5.5",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "~5.6.3",
+    "vite": "^6.0.7",
+    "vue-tsc": "^2.1.10"
+  }
+}

@@ -1,0 +1,36 @@
+﻿渠道 ID,显示名,原工程入口类型,入口状态,原工程网站,分账号独立网页（待真机验证）,独立模型服务（仅模拟测试）,固定 API 地址,服务文档,原签到适配器,原余额适配器,本补丁自动授权,操作说明,API 注意事项
+codearts,CodeArts（华为云）,产品官网,浏览器,https://www.huaweicloud.com/product/codearts.html,无,无,,,无,无,无,进入华为云控制台，选择 CodeArts 与正确的区域。,
+buddy,CodeBuddy（腾讯）,产品官网,浏览器,https://www.codebuddy.cn/,同域网页,无,,,无,无,无,使用腾讯产品页提供的账号入口或官方插件完成登录。,
+workbuddy,WorkBuddy（国际版）,国际官网,浏览器,https://www.workbuddy.ai/,同域网页,无,,,无,无,无,请在国际版页面或其官方客户端登录。,
+lobsterai,LobsterAI（有道）,官方客户端,浏览器,https://lobsterai.youdao.com/,无,无,,,无,有,无,在有道官方客户端登录后查看订阅与积分。,
+qoder,Qoder,网页登录,浏览器,https://qoder.com/users/sign-in,同域网页,无,,,有,有,无,使用国际站账号，确认域名为 qoder.com。,
+qodercn,Qoder（中国版）,国内官网,浏览器,https://qoder.cn/,同域网页,无,,,有,有,无,选择中国站的登录入口，国内外账号分开管理。,
+trae,TRAE（字节）,网页登录,浏览器,https://www.trae.cn/login,同域网页,无,,,有,有,无,在 TRAE 中国站完成官方授权。,
+cline,Cline,官方迁移说明,浏览器,https://docs.cline.bot/joining-replit,无,ClinePass · 存量用户,https://api.cline.bot/api/v1,https://docs.cline.bot/getting-started/clinepass,无,无,无,Cline 已关闭新账号注册，现有账号服务计划于 2027 年 1 月 15 日结束。请参照官方说明选择兼容的模型服务。,请先阅读迁移说明。只接受仍有权限的 ClinePass Key 和 cline-pass/ 开头的完整模型名。
+raccoon,Raccoon（商汤）,产品官网,浏览器,https://xiaohuanxiong.com/,同域网页,无,,,无,有,无,选择商汤小浣熊的工作台入口。,
+minimax,MiniMax Code（中国版）,密钥管理,浏览器,https://platform.minimax.cn/user-center/basic-information/interface-key,同域网页,MiniMax 开放平台 · 中国,https://api.minimax.cn/v1,https://platform.minimax.cn/docs/api-reference/text-openai-api,有,有,无,国内开放平台的 API Key 与签到登录态用途不同。,使用中国站通用 API Key。编程套餐请核对适用范围。
+minimaxintl,MiniMax Code（国际版）,密钥管理,浏览器,https://platform.minimax.io/user-center/basic-information/interface-key,同域网页,MiniMax 开放平台 · 国际,https://api.minimax.io/v1,https://platform.minimax.io/docs/api-reference/text-openai-api,有,有,无,在国际版 API 平台管理个人授权，注意区分地区。,仅使用国际站通用 API Key。
+zcode,ZCode（智谱）,官方客户端,浏览器,https://zcode.z.ai/,无,智谱开放平台 · 通用 API,https://open.bigmodel.cn/api/paas/v4,https://docs.bigmodel.cn/,无,无,无,在 ZCode 官方客户端选择对应的智谱账号。,独立使用中国站通用模型 API。请勿填写 ZCode 登录信息或 Coding Plan 专用密钥。
+gemini,Gemini Code Assist,授权指南,浏览器,https://developers.google.com/gemini-code-assist/docs/set-up-gemini,无,Gemini Developer API,https://generativelanguage.googleapis.com/v1beta/openai,https://ai.google.dev/gemini-api/docs/openai,无,无,无,按 Google 的步骤在 IDE 里关联账号。,需要开发者 API Key。Code Assist 的 IDE 登录不会授予此权限。
+officeace,OfficeAce,授权指南,浏览器,https://support.huaweicloud.com/qs-officeace/officeace_01_0001.html,无,无,,,无,无,无,参照华为云 OfficeAce 官方快速入门完成登录。,
+accio,Accio（阿里）,产品官网,浏览器,https://www.accio.com/,同域网页,无,,,无,无,无,进入 Accio 工作台，按官网提示登录。,
+astudio,AStudio（讯飞）,产品官网,浏览器,https://agent.xfyun.cn/overview/,同域网页,无,,,无,无,无,选择讯飞 AStudio 的登录或客户端入口。,
+agnescode,AgnesCode,国内官网,浏览器,https://agnes-ai.cn/agnescode,同域网页,Agnes AI · 中国,https://api.agnes-ai.cn/v1,https://www.agnes-ai.cn/zh-Hans/docs/quickstart,无,无,无,在国内版页面管理服务与个人授权。,填写中国站开发者 API Key 和支持聊天补全的模型。
+agnescodeintl,AgnesCode（国际版）,国际官网,浏览器,https://agnes-ai.com/agnescode,同域网页,Agnes AI · 国际,https://apihub.agnes-ai.com/v1,https://www.agnes-ai.com/en/docs/quickstart,无,无,无,选择国际站使用的账号与工作区。,仅使用国际站开发者密钥和模型名。
+qurwork,QuWork,产品官网,浏览器,https://quwork.cn/,同域网页,无,,,无,无,无,在 QuWork 官网选择桌面端或官方登录入口。,
+deveco,DevEco Code（华为）,官方客户端,浏览器,https://developer.huawei.com/consumer/cn/deveco-studio/,无,无,,,无,有,无,在 DevEco Studio 内按官方指引关联华为开发者账号。,
+marvis,腾讯 Marvis,产品官网,浏览器,https://marvis.qq.com/,同域网页,无,,,无,无,无,从腾讯 Marvis 官网进入对应客户端。,
+magicrew,超级麦吉,国内官网,浏览器,https://www.letsmagic.cn/,同域网页,无,,,无,无,无,登录超级麦吉后选择正确的组织。,
+magicrewintl,MagiCrew（国际版）,国际官网,浏览器,https://www.magicrew.ai/,同域网页,无,,,无,无,无,在 MagiCrew 国际版选取工作区。,
+loomy,Loomy（讯飞）,产品官网,浏览器,https://loomy.xunfei.cn/,同域网页,无,,,无,有,无,进入讯飞 Loomy，按其页面显示的方式登录。,
+autoclaw,AutoClaw（智谱）,官方客户端,浏览器,https://autoclaw.zhipuai.cn/,无,无,,,无,无,无,在中国版 AutoClaw 客户端完成登录。,
+autoclawintl,AutoClaw（国际版）,授权指南,浏览器,https://autoclaw.z.ai/en/docs/getting-started/,无,无,,,无,无,无,按国际版指引在客户端完成首次设置。,
+doubao,豆包（字节）,网页工作台,浏览器,https://www.doubao.com/chat/,同域网页,火山方舟 · 北京,https://ark.cn-beijing.volces.com/api/v3,https://www.volcengine.com/docs/82379,无,无,无,在豆包官方会话页面选择登录。,使用北京区域方舟 API Key，填写模型 ID 或推理接入点 ID。豆包网页账号不通用。
+today,Today（国内版）,官方客户端,浏览器,https://todayai.cn/downloads,无,无,,,无,无,无,按中国版指引选择对应设备。,
+todayintl,Today（国际版）,国际官网,浏览器,https://today.ai/,同域网页,无,,,无,无,无,在 Today 国际站选择适用的官方客户端。,
+modelscope,ModelScope（魔搭）,密钥管理,浏览器,https://www.modelscope.cn/my/myaccesstoken,同域网页,魔搭 API 推理,https://api-inference.modelscope.cn/v1,https://www.modelscope.cn/docs/model-service/API-Inference/intro,无,无,无,在魔搭个人中心管理本人获授权使用的 API 访问令牌。,使用个人访问令牌和支持 API 推理的完整模型 ID。
+qiniu,Qiniu（七牛云）,密钥管理,浏览器,https://portal.qiniu.com/ai-inference/api-key,同域网页,七牛云 AI 推理,https://api.qnaigc.com/v1,https://developer.qiniu.com/products/aitokenapi/inference-api/1-real-time-ai-interface-api,无,无,无,前往七牛云 AI 推理控制台管理 API Key。,使用 AI 推理专用 API Key，勿填云账户的 AccessKey 或 SecretKey。
+baizhi,百智云,产品官网,浏览器,https://www.baizhi.cloud/,同域网页,长亭百智云模型广场,https://model-square.app.baizhi.cloud/v1,https://model-square.app.baizhi.cloud/guide,无,无,无,从长亭百智云官网进入控制台。,使用模型广场的 API Token。MonkeyCode 的账户权限单独管理。
+opencode,OpenCode,网页登录,浏览器,https://opencode.ai/console/login,同域网页,OpenCode Console · OpenAI 网关,https://opencode.ai/inference/openai/v1,https://opencode.ai/docs/console/gateways/,无,无,无,在 OpenCode Console 登录并选择相应工作区。,只用于支持此网关的工作区和模型。请勿混用 Go 或 Zen 专用端点。
+monkeycode,MonkeyCode,国内官网,浏览器,https://auth.baizhi.cloud/landing/monkeycode,同域网页,无,,,无,无,无,在长亭百智云的 MonkeyCode 页面选择入口。,
+monkeycodeintl,MonkeyCode 国际站,项目在线入口,待核实，禁用,https://monkeycode-ai.net/,无,无,,,无,无,无,官方项目提供的在线地址。尚未核实独立国际账号体系。,

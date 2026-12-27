@@ -1,0 +1,28 @@
+# 依赖与产物
+node_modules/
+dist/
+shots/
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+
+# 发布签名（绝不提交）
+android/keystore.properties
+android/*.jks
+android/*.keystore
+
+# 系统杂物
+.DS_Store
+*.log
+
+# Capacitor 同步生成的 Web 资源（由 npm run build + npx cap sync android 重新生成）
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+
+# 测试运行临时文件
+.loomy-e2e-entry-*.ts

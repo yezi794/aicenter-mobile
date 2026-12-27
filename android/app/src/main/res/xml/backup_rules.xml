@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 及以下的自动备份规则。
+
+  为什么排除 CapacitorStorage：账号池凭据、第三方 API Key 都存在这里，用的是
+  AndroidKeyStore 里不可导出、也不会被备份带走的 AES 密钥。若让系统把密文备份到云端、
+  再还原到新设备，就会出现「密文在、密钥不在」的一堆解不开的残骸。
+  整池搬家请用应用内「备份与恢复」的口令导出文件（PBKDF2 派生密钥，跨设备可解）。
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="CapacitorStorage.xml" />
+    <exclude domain="sharedpref" path="CapacitorStorage" />
+    <exclude domain="root" path="app_webview" />
+</full-backup-content>
